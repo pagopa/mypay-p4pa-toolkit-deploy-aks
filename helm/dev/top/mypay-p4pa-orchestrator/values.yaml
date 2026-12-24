@@ -1,7 +1,7 @@
 microservice-chart:
   image:
     repository: ghcr.io/pagopa/mypay-p4pa-orchestrator
-    tag: develop-latest
+    tag: develop-latest@sha256:85cefed1f83e5ce926b26655e3eb9299ae2fa7a8d653456c3e22f2b86771206c
     pullPolicy: Always
 
   ingress:
